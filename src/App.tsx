@@ -10,6 +10,10 @@ import {
 import type { LucideIcon } from 'lucide-react'
 import './App.css'
 
+// Works both in dev (/) and on GitHub Pages (/repo-name/).
+const asset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
+
 type Slide = {
   tag: string
   title: string
@@ -746,7 +750,7 @@ export default function App() {
                   }}
                 >
                   <img
-                    src="/images/00-title.webp"
+                    src={asset('/images/00-title.webp')}
                     alt="O‘rnatilgan tizimlar: mikrokontroller, sensorlar va boshqaruv qurilmalari"
                     style={{
                       width: '100%',
@@ -864,7 +868,7 @@ export default function App() {
                     transition={{ duration: 0.6 }}
                   >
                     <img
-                      src={slide.image}
+                      src={asset(slide.image)}
                       alt={slide.title}
                       onError={() => setImageError(true)}
                     />

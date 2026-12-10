@@ -1,3 +1,31 @@
+# O‘rnatilgan tizimlar — taqdimot
+
+12-ma’ruza uchun interaktiv taqdimot (React + Vite).
+
+## Havola
+
+Sayt manzili: **https://mutaljon.github.io/Embedded-Systems-Presentation/**
+
+Repo: **https://github.com/Mutaljon/Embedded-Systems-Presentation**
+
+GitHub Pages yoqilgandan keyin shu havola ishlaydi.
+
+## GitHubga yuklash
+
+1. Repo allaqachon bor: `Mutaljon/Embedded-Systems-Presentation`.
+2. Shu papkada (remote allaqachon qo‘shilgan):
+
+   ```bash
+   git push -u origin main
+   ```
+
+3. Repo → **Settings → Pages → Source: GitHub Actions** ni tanlang.
+4. Har `push`dan keyin sayt avtomatik yig‘iladi.
+
+Lokal ishga tushirish: `npm install` → `npm run dev`.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
